@@ -18,6 +18,6 @@ source /home/pc001/.bashrc
 fnm use --install-if-missing 20  
 查看node版本  
 node -v   
-![image](https://github.com/inveta/PeerStreamEnterprise/assets/40832854/b57f00b8-9729-49a7-876e-4f76065cc53c)
+![1719740126516](https://github.com/inveta/PeerStreamEnterprise/assets/40832854/61c62d53-8a38-41bb-bedd-a8b78fe0b701)
 
 
