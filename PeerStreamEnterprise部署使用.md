@@ -69,7 +69,14 @@ node execue.js
 需要在test.html中修改为实际的IP地址和端口，另外前缀根据urlprefix的配置进行填写 ，每个UE工程都有一个单独的前缀。  
 ![image](https://github.com/inveta/PeerStreamEnterprise/assets/40832854/76e3628b-9c60-4898-8b2e-dfa61f393877)
 
+然后双击打开即可，signal的控制台出现如下界面：
+![image](https://github.com/inveta/PeerStreamEnterprise/assets/40832854/ed2b45fa-1564-4e57-9336-cf12a6191a17)
 
+execue表示连接上来的execue.js  
+PeerStream 表示连接上来的前端网页  
+UnrealEngine 表示启动的虚幻实例  
+
+然后test.html 可以出来画面 就表示正常的  
 
 
 
