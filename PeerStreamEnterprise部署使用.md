@@ -39,5 +39,27 @@ signalPort：signal信令服务的端口
 signalIp：signal信令服务的IP地址  
 execueIp：execue本地运行的IP地址，需要与signal.json中配置的machine的IP地址一致  
 ## signal.json
+PORT：监听端口  
+exeUeCoolTime：启动UE实例逻辑占用显存的释放时间（UE启动中，还没有占用显存，先占用）  
+idleReleaseTime：UE实例没有使用被回收时间  
+SignalIp：信令服务器的IP地址  
+WebRTCFps：像素流发送的帧率  
+ResX ResY：图像分辨率    
+Unattended：忽视异常  
+RenderOffScreen：后台渲染画面，前台不显示  
+AudioMixer：混合音频  
+machine：是一个数组，保存不同的机器信息主要包括IP地址，以及显卡数量  
+gpucard：GPU显卡的序号，从0开始  
+gpumemory：GPU的显存大小  
+ueprogram：UE工程管理，是一个数组，可以管理多个工程  
+name：UE工程名称  
+path：UE的工程路径  
+urlprefix：项目前缀，每个UE工程需要唯一，三维调用使用  
+gpumemory：UE实例占用的显存大小  
+param：其他自定义的启动参数  
+iceServers：设置turnserver服务的地址，内网无需配置，公网访问需要  
+
+
+
 
 
