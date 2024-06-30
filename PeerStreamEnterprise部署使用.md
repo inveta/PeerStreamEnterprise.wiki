@@ -59,6 +59,17 @@ gpumemory：UE实例占用的显存大小
 param：其他自定义的启动参数  
 iceServers：设置turnserver服务的地址，内网无需配置，公网访问需要  
 
+# 启动程序
+启动signal服务  
+node signal.js  
+启动execue服务  
+node execue.js  
+
+# 测试服务
+需要在test.html中修改为实际的IP地址和端口，另外前缀根据urlprefix的配置进行填写 ，每个UE工程都有一个单独的前缀。  
+![image](https://github.com/inveta/PeerStreamEnterprise/assets/40832854/76e3628b-9c60-4898-8b2e-dfa61f393877)
+
+
 
 
 
