@@ -56,6 +56,7 @@ name：UE工程名称
 path：UE的工程路径  
 urlprefix：项目前缀，每个UE工程需要唯一，三维调用使用  
 gpumemory：UE实例占用的显存大小  
+preload：预加载UE实例 提高用户体验  
 param：其他自定义的启动参数  
 iceServers：设置turnserver服务的地址，内网无需配置，公网访问需要  
 
