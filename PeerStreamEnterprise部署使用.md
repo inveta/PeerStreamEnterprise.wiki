@@ -42,6 +42,7 @@ execueIp：execue本地运行的IP地址，需要与signal.json中配置的machi
 PORT：监听端口  
 exeUeCoolTime：启动UE实例逻辑占用显存的释放时间（UE启动中，还没有占用显存，先占用）  
 idleReleaseTime：UE实例没有使用被回收时间  
+preloadReleaseTime：预加载的实例没有使用被回收掉额时间  
 SignalIp：信令服务器的IP地址  
 WebRTCFps：像素流发送的帧率  
 ResX ResY：图像分辨率    
