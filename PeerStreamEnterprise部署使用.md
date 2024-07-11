@@ -68,7 +68,10 @@ node signal.js
 node execue.js  
 
 # 测试服务
-需要在test.html中修改为实际的IP地址和端口，另外前缀根据urlprefix的配置进行填写 ，每个UE工程都有一个单独的前缀。  
+在浏览器输入IP地址+端口号就可以直接访问测试网页。默认匹配第一个ueprogram。
+![image](https://github.com/inveta/PeerStreamEnterprise/assets/40832854/9f23b072-b607-4f0d-9e05-f2ac741b9218)
+
+另外还可以需要在dist/index.html中修改为实际的IP地址和端口，另外前缀根据urlprefix的配置进行填写 ，每个UE工程都有一个单独的前缀
 ![image](https://github.com/inveta/PeerStreamEnterprise/assets/40832854/76e3628b-9c60-4898-8b2e-dfa61f393877)
 
 然后双击打开即可，signal的控制台出现如下界面：
@@ -78,7 +81,11 @@ execue表示连接上来的execue.js
 PeerStream 表示连接上来的前端网页  
 UnrealEngine 表示启动的虚幻实例  
 
-然后test.html 可以出来画面 就表示正常的  
+# 网页托管
+可以将打包的前端文件拷贝到dist目录下面，就可以自动进行托管。  
+默认访问index.html文件，为其入口文件。 
+输入IP地址+端口即可访问。   
+![image](https://github.com/inveta/PeerStreamEnterprise/assets/40832854/1c292317-5c24-40f8-8352-80caa4f6900a)
 
 
 
