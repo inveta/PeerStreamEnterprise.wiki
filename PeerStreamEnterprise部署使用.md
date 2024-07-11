@@ -69,12 +69,12 @@ node execue.js
 
 # 测试服务
 在浏览器输入IP地址+端口号就可以直接访问测试网页。默认匹配第一个ueprogram。
-![image](https://github.com/inveta/PeerStreamEnterprise/assets/40832854/9f23b072-b607-4f0d-9e05-f2ac741b9218)
+![image](https://github.com/inveta/PeerStreamEnterprise/assets/40832854/98e08b49-bb2c-4846-b4c7-f0690af8a650)
 
-另外还可以需要在dist/index.html中修改为实际的IP地址和端口，另外前缀根据urlprefix的配置进行填写 ，每个UE工程都有一个单独的前缀
+另外还可以需要在dist/index.html中修改为实际的IP地址和端口，另外前缀根据urlprefix的配置进行填写 ，每个UE工程都有一个单独的前缀  
 ![image](https://github.com/inveta/PeerStreamEnterprise/assets/40832854/76e3628b-9c60-4898-8b2e-dfa61f393877)
 
-然后双击打开即可，signal的控制台出现如下界面：
+然后双击打开即可，signal的控制台出现如下界面：  
 ![image](https://github.com/inveta/PeerStreamEnterprise/assets/40832854/ed2b45fa-1564-4e57-9336-cf12a6191a17)
 
 execue表示连接上来的execue.js  
