@@ -40,9 +40,9 @@ signalIp：signal信令服务的IP地址
 execueIp：execue本地运行的IP地址，需要与signal.json中配置的machine的IP地址一致  
 ## signal.json
 PORT：监听端口  
-exeUeCoolTime：启动UE实例逻辑占用显存的释放时间（UE启动中，还没有占用显存，先占用）  
-idleReleaseTime：UE实例没有使用被回收时间  
-preloadReleaseTime：预加载的实例没有使用被回收掉额时间  
+exeUeCoolTime：启动UE实例逻辑占用显存的释放时间（UE启动中，还没有占用显存，先占用）单位为秒 默认60  
+idleReleaseTime：UE实例没有使用被回收时间单位为秒 默认120  
+preloadReleaseTime：预加载的实例没有使用被回收掉额时间单位为秒 默认4*60*60  
 SignalIp：信令服务器的IP地址  
 WebRTCFps：像素流发送的帧率  
 ResX ResY：图像分辨率    
