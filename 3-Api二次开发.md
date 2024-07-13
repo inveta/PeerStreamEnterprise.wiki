@@ -45,3 +45,37 @@ password：为密码的sha256的值
     "message": "Failed to authenticate token"
 }`
 
+# 获取系统配置
+url地址  
+`http://127.0.0.1:88/api/getsystemparam`  
+
+请求示例  
+![image](https://github.com/user-attachments/assets/2776ac5d-bc08-4123-951a-beeedf77adb7)
+
+
+返回示例  
+`{
+    "status": 0,
+    "message": "success",
+    "PORT": 88,
+    "auth": false,
+    "exeUeCoolTime": 60,
+    "idleReleaseTime": 20,
+    "preloadReleaseTime": 120,
+    "SignalIp": "127.0.0.1",
+    "WebRTCFps": 30,
+    "ResX": 1920,
+    "ResY": 1080,
+    "Unattended": true,
+    "RenderOffScreen": true,
+    "AudioMixer": true,
+    "iceServers": [
+        {
+            "urls": [
+                "stun:stun.l.google.com:19302"
+            ],
+            "username": "1",
+            "credential": "1"
+        }
+    ]
+}`
