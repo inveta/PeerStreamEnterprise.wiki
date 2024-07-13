@@ -115,3 +115,26 @@ url地址
         }
     ]
 }`
+
+# 更新服务器配置
+url地址  
+`http://127.0.0.1:88/api/updatemachineinfo` 
+
+![image](https://github.com/user-attachments/assets/5c5f7bb3-ee2d-4e0f-a9eb-eeb138465867)
+
+传入参数格式如下  
+`{
+    "machine": [
+        {
+            "ip": "127.0.0.1",
+            "gpu": [
+                {
+                    "gpucard": 0,
+                    "gpumemory": 16
+                }
+            ]
+        }
+    ]
+}`
+
+
