@@ -79,3 +79,17 @@ url地址
         }
     ]
 }`
+
+# 更新系统配置
+url地址  
+`http://127.0.0.1:88/api/updatesystemparam`  
+
+上面获取到的所有参数都可以更新，如果更新哪个参数，只需要传入哪个参数即可  
+比如我们要更新PORT，示例如下  
+![image](https://github.com/user-attachments/assets/8fafc80a-6846-4e27-a464-c97a514037f6)
+
+此时配置文件也会更新成99  
+![image](https://github.com/user-attachments/assets/d4b8a7d7-628c-4ca2-a2e6-6b8c50901b94)
+
+不过更新系统端口 需要重新程序 不会立即生效  
+
