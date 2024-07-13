@@ -93,3 +93,25 @@ url地址
 
 不过更新系统端口 需要重新程序 不会立即生效  
 
+# 获取服务器配置
+url地址  
+`http://127.0.0.1:88/api/getmachineinfo`  
+
+![image](https://github.com/user-attachments/assets/f982afb2-a652-48d4-b598-805dae62e26e)
+
+返回数据格式如下  
+`{
+    "status": 0,
+    "message": "success",
+    "machine": [
+        {
+            "ip": "127.0.0.1",
+            "gpu": [
+                {
+                    "gpucard": 0,
+                    "gpumemory": 16
+                }
+            ]
+        }
+    ]
+}`
