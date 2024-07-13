@@ -137,4 +137,38 @@ url地址
     ]
 }`
 
+# 获取UE程序配置
+url地址  
+`http://127.0.0.1:88/api/getueprograminfo`  
 
+![image](https://github.com/user-attachments/assets/1af975af-c421-4c95-9db9-cfd5a8572b32)
+
+返回数据格式  
+`{
+    "status": 0,
+    "message": "success",
+    "ueprogram": [
+        {
+            "name": "test",
+            "path": "D:\\UEProject\\ue51\\Windows\\ue51.exe",
+            "urlprefix": "hedongzai",
+            "gpumemory": 9,
+            "preload": false,
+            "param": ""
+        },
+        {
+            "name": "test",
+            "path": "D:\\UEProject\\ue51\\Windows\\ue51.exe",
+            "urlprefix": "hensan",
+            "gpumemory": 8,
+            "preload": false,
+            "param": ""
+        }
+    ]
+}`
+
+# 更新UE程序配置
+url地址  
+`http://127.0.0.1:88/api/updateueprograminfo`  
+
+![image](https://github.com/user-attachments/assets/9787cbd2-caa5-4769-8b56-36042086eddb)
