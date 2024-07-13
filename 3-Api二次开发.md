@@ -8,13 +8,14 @@
 ![image](https://github.com/user-attachments/assets/3493b26d-9bb5-4ea7-8c05-53f3448c4a1e)
 
 # 登录接口
-url地址 
-`http://127.0.0.1:88/api/auth`  
+url地址  
+`http://127.0.0.1:88/api/auth`   
+ 
 传入参数   
 `{
     "username":"admin",
     "password":"dd2f757773f1fb6c690f3c1305c739bc4e8f35fd3e9eb69c4cdeb98d716f7eec"
-}`
+}`  
 username：用户名  
 password：为密码的sha256的值  
 
@@ -26,11 +27,11 @@ password：为密码的sha256的值
     "status": 0,
     "message": "success",
     "token": "eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6ImFkbWluIiwiaWF0IjoxNzIwODU1NDI3LCJleHAiOjE3MjA4NTkwMjd9.aVF41Dt8UqxuvfIiI2d9oNhMWKOaqIdla69q-MoMVeTl-7KbjVIHGTr1jexSazpwv5bQMU96kMEEFgRXaKz4vGZLBjF3kPA4iF72vuRF95CvQAgf31ITLtaHmQrctk-bFI_9Hby9qTQhQydQSMOx-1kKSIhcEMccilJEtxfrDtnemjjBhBDv2YxIkAkMNSdJV64MVkSytJJrPGwnWFyfCbCw8O1ZqAWJE4dthV9he5aR9x-IhG37niWYVUFe8ThyUk-ALeFk58nDLRldUmSPS-SC-YDy3NBbq0iDNqMJ4OGXWBPTRCdiYWvH785v1aUqGLNFaFbV89GKHiCBx5uVOQ"
-}`
+}`  
 
 失败示例  
 `{
     "status": -1,
     "message": "Username or password are error"
-}`
+}`  
 
