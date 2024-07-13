@@ -1,7 +1,10 @@
 欢迎访问PeerStreamEnterprise wiki!  
 
+# 部署文档
 [1、首页](https://github.com/inveta/PeerStreamEnterprise/wiki)  
 [2、部署使用](https://github.com/inveta/PeerStreamEnterprise/wiki/2-%E9%83%A8%E7%BD%B2%E4%BD%BF%E7%94%A8)  
 [3、Api二次开发](https://github.com/inveta/PeerStreamEnterprise/wiki/3-Api%E4%BA%8C%E6%AC%A1%E5%BC%80%E5%8F%91)  
 [4、访问安全](https://github.com/inveta/PeerStreamEnterprise/wiki/4-%E8%AE%BF%E9%97%AE%E5%AE%89%E5%85%A8)
 
+# 视频教程
+[1、三分钟入门](https://www.bilibili.com/video/BV1DXbMe6EAr/)
