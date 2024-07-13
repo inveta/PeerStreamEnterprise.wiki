@@ -35,3 +35,13 @@ password：为密码的sha256的值
     "message": "Username or password are error"
 }`  
 
+# token鉴权
+除了登录以外的接口，都需要进行token鉴权，将登录成功返回的token赋值给Authorization即可  
+![image](https://github.com/user-attachments/assets/d5b6e3e7-530a-4d14-b51b-76709325838b)
+
+如果token鉴权失败，返回失败示例如下  
+`{
+    "status": -1,
+    "message": "Failed to authenticate token"
+}`
+
