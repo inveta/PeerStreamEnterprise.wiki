@@ -172,3 +172,48 @@ url地址
 `http://127.0.0.1:88/api/updateueprograminfo`  
 
 ![image](https://github.com/user-attachments/assets/9787cbd2-caa5-4769-8b56-36042086eddb)
+
+# 获取在线进程
+url地址  
+`http://127.0.0.1:88/api/getrunprocess`   
+
+返回数据格式
+![image](https://github.com/user-attachments/assets/3c393455-8062-4a42-94dc-1019edd7c83b)  
+
+一共有3种类型，分别为Execue、PeerStream、UnrealEngine  
+`{
+    "status": 0,
+    "message": [
+        {
+            "type": "Execue",
+            "address": "::ffff:127.0.0.1",
+            "PORT": 52745,
+            "path": "",
+            "date": "2024/07/14 17:10:43",
+            "execueip": "127.0.0.1",
+            "gpucardid": "",
+            "runtime": "55s"
+        },
+        {
+            "type": "PeerStream",
+            "address": "::ffff:127.0.0.1",
+            "PORT": 52778,
+            "path": "hedongzai",
+            "date": "2024/07/14 17:10:57",
+            "execueip": "",
+            "gpucardid": "",
+            "runtime": "40s"
+        },
+        {
+            "type": "UnrealEngine",
+            "address": "::ffff:127.0.0.1",
+            "PORT": 52781,
+            "path": "hedongzai",
+            "date": "2024/07/14 17:10:59",
+            "execueip": "127.0.0.1",
+            "gpucardid": "0",
+            "runtime": "39s"
+        }
+    ]
+}`  
+
