@@ -217,3 +217,16 @@ url地址
     ]
 }`  
 
+# 杀掉在线进程
+url地址  
+`http://127.0.0.1:88/api/killrunprocess`  
+
+参数，目前只支持PeerStream和UnrealEngine两种类型
+{
+    "type": "PeerStream",
+    "address": "::ffff:127.0.0.1",
+    "PORT": 58425
+}
+
+![image](https://github.com/user-attachments/assets/9c59ba0d-677a-43ee-a441-cbc39e7f5b32)
+
