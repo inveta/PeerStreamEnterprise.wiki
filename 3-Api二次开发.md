@@ -230,3 +230,47 @@ url地址
 
 ![image](https://github.com/user-attachments/assets/9c59ba0d-677a-43ee-a441-cbc39e7f5b32)
 
+# 获取服务器使用率
+url地址  
+`http://127.0.0.1:11188/api/getmachinerate`  
+
+参数为需要查询的服务器的IP地址    
+`{
+    "machineip":"127.0.0.1"
+}`  
+![image](https://github.com/user-attachments/assets/cc0b584e-895a-49c8-a442-2981aedd7629)
+
+应答成功数据
+
+`{
+    "status": 0,
+    "message": "success",
+    "machineip": "127.0.0.1",
+    "cpuusage": 0,
+    "totalmemory": 137307488256,
+    "usedmemory": 12717813760,
+    "gpuinfo": [
+        {
+            "name": "NVIDIA GeForce RTX 4060 Ti",
+            "totalMemory": 16380,
+            "usedMemory": 911
+        }
+    ]
+}`
+
+服务器不在线情况  
+`{
+    "status": -1,
+    "message": "not one line",
+    "machineip": "127.0.0.1"
+}`
+
+异常情况  
+`{
+    "status": -1,
+    "message": "Request timed out"，
+    "machineip": "127.0.0.1"
+}`  
+
+
+
