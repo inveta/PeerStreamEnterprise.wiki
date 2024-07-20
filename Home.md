@@ -7,4 +7,5 @@
 [4、访问安全](https://github.com/inveta/PeerStreamEnterprise/wiki/4-%E8%AE%BF%E9%97%AE%E5%AE%89%E5%85%A8)
 
 # 视频教程
-[1、三分钟入门](https://www.bilibili.com/video/BV1DXbMe6EAr/)
+[1、三分钟入门](https://www.bilibili.com/video/BV1DXbMe6EAr/)  
+[2、linux部署入门](https://www.bilibili.com/video/BV1wf8MehEHV/)  
