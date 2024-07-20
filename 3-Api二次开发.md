@@ -238,7 +238,8 @@ url地址
 `{
     "machineip":"127.0.0.1"
 }`  
-![image](https://github.com/user-attachments/assets/cc0b584e-895a-49c8-a442-2981aedd7629)
+![image](https://github.com/user-attachments/assets/cfc4fe8d-f63c-4329-ac86-ae7869eaa4e7)
+
 
 应答成功数据
 
