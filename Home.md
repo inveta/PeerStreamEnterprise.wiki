@@ -4,8 +4,8 @@
 [1、首页](https://github.com/inveta/PeerStreamEnterprise/wiki)  
 [2、部署使用](https://github.com/inveta/PeerStreamEnterprise/wiki/2-%E9%83%A8%E7%BD%B2%E4%BD%BF%E7%94%A8)  
 [3、Api二次开发](https://github.com/inveta/PeerStreamEnterprise/wiki/3-Api%E4%BA%8C%E6%AC%A1%E5%BC%80%E5%8F%91)  
-[4、访问安全](https://github.com/inveta/PeerStreamEnterprise/wiki/4-%E8%AE%BF%E9%97%AE%E5%AE%89%E5%85%A8)
-
+[4、访问安全](https://github.com/inveta/PeerStreamEnterprise/wiki/4-%E8%AE%BF%E9%97%AE%E5%AE%89%E5%85%A8)  
+[5、UE异常断线事件](https://github.com/inveta/PeerStreamEnterprise/wiki/5-UE%E5%BC%82%E5%B8%B8%E6%96%AD%E7%BA%BF%E4%BA%8B%E4%BB%B6)  
 # 视频教程
 [1、三分钟入门](https://www.bilibili.com/video/BV1DXbMe6EAr/)  
 [2、linux部署入门](https://www.bilibili.com/video/BV1wf8MehEHV/)  
