@@ -6,7 +6,8 @@ UE实例偶发崩溃是一个很正常的事情，目前peerstream.js针对这�
 监听ueDisConnected事件，就可以拿到这个异常事件。  
 ps.addEventListener('ueDisConnected', e => {
     ps.ws.close()
-});
+});  
+
 ![image](https://github.com/user-attachments/assets/35fcbf5a-0dfb-45b8-b705-901d77c092dc)
 
 
