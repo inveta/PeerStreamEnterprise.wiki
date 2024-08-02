@@ -9,3 +9,4 @@
 # 视频教程
 [1、三分钟入门](https://www.bilibili.com/video/BV1DXbMe6EAr/)  
 [2、linux部署入门](https://www.bilibili.com/video/BV1wf8MehEHV/)  
+[3、国内最佳部署入门|](https://www.bilibili.com/video/BV1GhiuecEpK/)  
