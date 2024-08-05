@@ -6,6 +6,9 @@
 [3、Api二次开发](https://github.com/inveta/PeerStreamEnterprise/wiki/3-Api%E4%BA%8C%E6%AC%A1%E5%BC%80%E5%8F%91)  
 [4、访问安全](https://github.com/inveta/PeerStreamEnterprise/wiki/4-%E8%AE%BF%E9%97%AE%E5%AE%89%E5%85%A8)  
 [5、UE异常断线事件](https://github.com/inveta/PeerStreamEnterprise/wiki/5-UE%E5%BC%82%E5%B8%B8%E6%96%AD%E7%BA%BF%E4%BA%8B%E4%BB%B6)  
+[6、支持中文](https://github.com/inveta/PeerStreamEnterprise/wiki/6-%E4%B8%AD%E6%96%87%E6%94%AF%E6%8C%81)   
+
+
 # 视频教程
 [1、三分钟入门](https://www.bilibili.com/video/BV1DXbMe6EAr/)  
 [2、linux部署入门](https://www.bilibili.com/video/BV1wf8MehEHV/)  
