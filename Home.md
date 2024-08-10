@@ -15,4 +15,6 @@
 [3、国内最佳部署入门](https://www.bilibili.com/video/BV1GhiuecEpK/)  
 [4、中文支持](https://www.bilibili.com/video/BV1y9iwewETJ/)  
 [5、鼠标不操作自动释放资源](https://www.bilibili.com/video/BV1BuYEexEcr/)  
+[6、V1.0发布](https://www.bilibili.com/video/BV1UKY7eBE34/)  
+
 
