@@ -7,7 +7,7 @@
 [4、访问安全](https://github.com/inveta/PeerStreamEnterprise/wiki/4-%E8%AE%BF%E9%97%AE%E5%AE%89%E5%85%A8)  
 [5、UE异常断线事件](https://github.com/inveta/PeerStreamEnterprise/wiki/5-UE%E5%BC%82%E5%B8%B8%E6%96%AD%E7%BA%BF%E4%BA%8B%E4%BB%B6)  
 [6、支持中文](https://github.com/inveta/PeerStreamEnterprise/wiki/6-%E4%B8%AD%E6%96%87%E6%94%AF%E6%8C%81)   
-[7、鼠标不操作自动释放资源](https://github.com/inveta/PeerStreamEnterprise/wiki/7%E3%80%81%E9%BC%A0%E6%A0%87%E4%B8%8D%E6%93%8D%E4%BD%9C%E8%87%AA%E5%8A%A8%E9%87%8A%E6%94%BE%E8%B5%84%E6%BA%90)  
+[7、鼠标不操作自动释放资源](https://github.com/inveta/PeerStreamEnterprise/wiki/7-%E9%BC%A0%E6%A0%87%E4%B8%8D%E6%93%8D%E4%BD%9C%E8%87%AA%E5%8A%A8%E9%87%8A%E6%94%BE%E8%B5%84%E6%BA%90)  
 [8、web配置界面](https://github.com/inveta/PeerStreamEnterprise/wiki/8%E3%80%81web%E9%85%8D%E7%BD%AE%E7%95%8C%E9%9D%A2)  
 
 # 视频教程
