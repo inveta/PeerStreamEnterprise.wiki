@@ -9,6 +9,7 @@
 [6、支持中文](https://github.com/inveta/PeerStreamEnterprise/wiki/6-%E4%B8%AD%E6%96%87%E6%94%AF%E6%8C%81)   
 [7、鼠标不操作自动释放资源](https://github.com/inveta/PeerStreamEnterprise/wiki/7-%E9%BC%A0%E6%A0%87%E4%B8%8D%E6%93%8D%E4%BD%9C%E8%87%AA%E5%8A%A8%E9%87%8A%E6%94%BE%E8%B5%84%E6%BA%90)  
 [8、web配置界面](https://github.com/inveta/PeerStreamEnterprise/wiki/8-web%E9%85%8D%E7%BD%AE%E7%95%8C%E9%9D%A2)  
+[9、常见问题解决](https://github.com/inveta/PeerStreamEnterprise/wiki/9-%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98%E8%A7%A3%E5%86%B3)  
 
 # 视频教程
 [1、三分钟入门](https://www.bilibili.com/video/BV1DXbMe6EAr/)  
