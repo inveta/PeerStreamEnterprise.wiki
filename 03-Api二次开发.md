@@ -278,7 +278,28 @@ url地址
 `http://127.0.0.1:11188/video.html?urlPrefix=ue4&token=asdffadgfg`  
 通过增加urlPrefix的参数以及token参数，可以弹出视频的播放窗口
 
+# 获取前端带宽
+访问url地址
+`http://127.0.0.1:11188/api/getpeerstreamstatus`  
+传入参数  
+`{
+    "address": "::ffff:127.0.0.1",
+    "PORT": 50258
+}`
+分别为之前kill前端的IP地址和端口  
+返回值如下  
+`{
+    "status": 0,
+    "message": "success",
+    "videoencoderqp": 8,
+    "netrate": "11.53"
+}`  
+其中videoencoderqp表示网络带宽情况，展示方式  
+小于27 为绿色 表示网络情况好  
+小于36 为橙色 表示网络情况一般  
+其他值 为红色 表示网络很差  
+netrate为占用网络带宽 单位为mbps 11表示11m的带宽  
 
-  
+![image](https://github.com/user-attachments/assets/dccee305-3520-4c7d-b182-86ec838feffc)
 
 
