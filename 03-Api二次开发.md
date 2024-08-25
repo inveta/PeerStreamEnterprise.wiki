@@ -273,5 +273,12 @@ url地址
     "machineip": "127.0.0.1"
 }`  
 
+# 弹出视频框
+示例如下  
+`http://127.0.0.1:11188/video.html?urlPrefix=ue4&token=asdffadgfg`  
+通过增加urlPrefix的参数以及token参数，可以弹出视频的播放窗口
+
+
+  
 
 
