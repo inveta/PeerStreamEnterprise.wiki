@@ -302,4 +302,23 @@ netrate为占用网络带宽 单位为mbps 11表示11m的带宽
 
 ![image](https://github.com/user-attachments/assets/dccee305-3520-4c7d-b182-86ec838feffc)
 
+# 获取分享链接
+访问url地址  
+`http://127.0.0.1:11188/api/getsharelink`  
+
+传入参数  
+`{
+    "username":"admin",
+    "address":"127.0.0.1:11188",
+    "urlPrefix":"ue4",
+    "period":20
+}`  
+username 为登录用户名  
+address 通过window.location.host获取  
+urlPrefix 每个UE实例的前缀  
+period 分享的链接的有效期 单位为小时  
+
+返回值如下  
+![image](https://github.com/user-attachments/assets/6ca838f4-070e-4290-8ded-5665dcde7c03)
+
 
