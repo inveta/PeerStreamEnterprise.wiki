@@ -20,6 +20,8 @@
 [5、鼠标不操作自动释放资源](https://www.bilibili.com/video/BV1BuYEexEcr/)  
 [6、V1.0发布](https://www.bilibili.com/video/BV1UKY7eBE34/)  
 [7、公网部署教程](https://www.bilibili.com/video/BV13DH7eEEc7)  
+[8、多项目管理|长时间无操作回收|卡顿优化|全屏预览](https://www.bilibili.com/video/BV1ZHpBeQE9A/)  
+
 
 
 
