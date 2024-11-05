@@ -21,6 +21,7 @@
 [6、V1.0发布](https://www.bilibili.com/video/BV1UKY7eBE34/)  
 [7、公网部署教程](https://www.bilibili.com/video/BV13DH7eEEc7)  
 [8、多项目管理|长时间无操作回收|卡顿优化|全屏预览](https://www.bilibili.com/video/BV1ZHpBeQE9A/)  
+[9、(UE5)像素流送PeerStream--码率压缩-公网访问再不愁](https://www.bilibili.com/video/BV117SmY6Es7/)   
 
 
 
