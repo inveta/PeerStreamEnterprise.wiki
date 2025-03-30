@@ -325,4 +325,78 @@ period 分享的链接的有效期 单位为小时
 返回值如下  
 ![image](https://github.com/user-attachments/assets/6ca838f4-070e-4290-8ded-5665dcde7c03)
 
+# 最短寻路  
+提供了路径查询功能，可以提供路网的已知点坐标，以及点的连线。可以查询出最短路径。  
+访问url地址  
+`http://127.0.0.1:11188/api/pathfinder`  
+
+输入参数  
+`{
+  "cmd": "routingOnRoadNet",
+  "action": "get",
+  "roadNet": {
+    "points": [
+      {
+        "id": "A",
+        "location": "X=0.0,Y=0.0,Z=0.0"
+      },
+      {
+        "id": "B",
+        "location": "X=0.0,Y=10,Z=0.0"
+      },
+      {
+        "id": "C",
+        "location": "X=-5.0,Y=5.0,Z=0.0"
+      },
+      {
+        "id": "D",
+        "location": "X=5.0,Y=5.0,Z=0.0"
+      }
+    ],
+    "lines": [
+      {
+        "linkIds": "A,C"
+      },
+      {
+        "linkIds": "C,B"
+      },
+      {
+        "linkIds": "A,D"
+      },
+      {
+        "linkIds": "D,B"
+      }
+      
+    ]
+  },
+  "routingPoints": [
+    {
+      "rp_id": "sssss",
+      "rp_location": "X=-2.0,Y=3.0,Z=0.0"
+    },
+    {
+      "rp_id": "sssss",
+      "rp_location": "X=4.0,Y=7.0,Z=0.0"
+    }
+  ]
+}
+`
+routingPoints  表示需要寻路的点的数组，每两个点会进行自动寻路。  
+
+输出参数  
+`{
+    "status": 0,
+    "message": "success",
+    "ResultPoints": [
+        "X=-2.50,Y=2.50,Z=0.00",
+        "X=0.0,Y=0.0,Z=0.0",
+        "X=5.0,Y=5.0,Z=0.0",
+        "X=3.50,Y=6.50,Z=0.00"
+    ]
+}
+`
+
+
+
+
 
