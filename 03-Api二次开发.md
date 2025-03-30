@@ -45,6 +45,10 @@ password：为密码的sha256的值
     "message": "Failed to authenticate token"
 }`
 
+增加了一个apitoken字段，可以设置调用接口，是否需要token鉴权
+![image](https://github.com/user-attachments/assets/9fb8ebf8-2b45-4991-8ae6-5851782c11fe)
+
+
 # 获取系统配置
 url地址  
 `http://127.0.0.1:88/api/getsystemparam`  
