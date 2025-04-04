@@ -440,6 +440,29 @@ routingPoints  表示需要寻路的点的数组，每两个点会进行自动�
 需要提供坐标系相同点的坐标值，这里主要是CoordinateA1和CoordinateA2 以及CoordinateB1和CoordinateB2  
 然后再提供A坐标系下的需要转换的坐标的值，即可进行坐标转换了。  
 
+应答数据  
+`{
+    "status": 0,
+    "message": "success",
+    "CoordinateB": [
+        {
+            "x": 3,
+            "y": 2
+        },
+        {
+            "x": 11,
+            "y": 11
+        }
+    ]
+}
+`  
+
+请求截图  
+![image](https://github.com/user-attachments/assets/a073deb8-594f-4f5c-a053-5e900118d0db)
+
+
+应答数据  
+![image](https://github.com/user-attachments/assets/89ea78c6-d092-4371-a5fe-e4ef3e2c3b64)
 
 
 
