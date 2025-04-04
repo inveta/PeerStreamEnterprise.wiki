@@ -402,5 +402,50 @@ routingPoints  表示需要寻路的点的数组，每两个点会进行自动�
 ![image](https://github.com/user-attachments/assets/e14c016e-a4d4-4391-8add-7b0b0c38acb3)
 
 
+# 坐标系转换  
+提供坐标系转换的能力，当人员定位等场景，需要将不同坐标系的坐标进行转换，这里只提供2维坐标系的坐标转换的能力。    
+访问url地址   
+`http://127.0.0.1:11188/api/coordinatecovert`   
+
+传入参数
+`{
+  "CoordinateA1": {
+    "x": 1,
+    "y": 1
+  },
+  "CoordinateA2": {
+    "x": 3,
+    "y": 1
+  },
+  "CoordinateB1": {
+    "x": 2,
+    "y": 2
+  },
+  "CoordinateB2": {
+    "x": 4,
+    "y": 2
+  },
+  "CoordinateA": [
+    {
+      "x": 2,
+      "y": 1
+    },
+    {
+      "x": 10,
+      "y": 10
+    }
+  ]
+}`  
+
+需要提供坐标系相同点的坐标值，这里主要是CoordinateA1和CoordinateA2 以及CoordinateB1和CoordinateB2  
+然后再提供A坐标系下的需要转换的坐标的值，即可进行坐标转换了。  
+
+
+
+
+
+
+
+
 
 
