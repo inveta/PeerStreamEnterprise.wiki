@@ -11,6 +11,7 @@
 [8、web配置界面](https://github.com/inveta/PeerStreamEnterprise/wiki/08-web%E9%85%8D%E7%BD%AE%E7%95%8C%E9%9D%A2)  
 [9、常见问题解决](https://github.com/inveta/PeerStreamEnterprise/wiki/09-%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98%E8%A7%A3%E5%86%B3)  
 [10、技术支持](https://github.com/inveta/PeerStreamEnterprise/wiki/10-%E6%8A%80%E6%9C%AF%E6%94%AF%E6%8C%81)  
+[11、像素流V2支持](https://github.com/inveta/PeerStreamEnterprise/wiki/11-%E5%83%8F%E7%B4%A0%E6%B5%81V2%E6%94%AF%E6%8C%81)  
 
 # 视频教程
 [1、三分钟入门](https://www.bilibili.com/video/BV1DXbMe6EAr/)  
